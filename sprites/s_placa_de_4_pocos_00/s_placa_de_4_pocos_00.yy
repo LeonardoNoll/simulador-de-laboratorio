@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":9,
   "parent":{
-    "name":"placa_de_4_pocos",
-    "path":"folders/Sprites/experiment_12/placa_de_4_pocos.yy",
+    "name":"placa_open",
+    "path":"folders/Sprites/experiment_12/placa_de_4_pocos/placa_open.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

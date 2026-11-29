@@ -5,14 +5,39 @@ if (tampado) {
 	other.deposit_locked = true
 	return
 }
-
-if (dentina == 2 && esmalte == 2 && acidulado == 0 && neutro == 0) {
-	sprite_index = s_placa_de_4_pocos_22b
-	neutro += 1
-} else if (dentina == 2 && esmalte == 2 && acidulado == 1 && neutro == 0) {
-	sprite_index = s_placa_de_4_pocos_22ab
-	neutro += 1
-} else {
+if (dentina == 2 && esmalte == 2)
+	if (acidulado == 0 && neutro == 0) {
+		sprite_index = s_placa_de_4_pocos_22_01
+		neutro += 1
+	}
+	else if (acidulado == 0 && neutro == 1) {
+		sprite_index = s_placa_de_4_pocos_22_02
+		neutro += 1
+	} 
+	else if (acidulado == 1 && neutro == 0){
+		sprite_index = s_placa_de_4_pocos_22_11
+		neutro += 1
+	}
+	else if (acidulado == 1 && neutro == 1){
+		sprite_index = s_placa_de_4_pocos_22_12
+		neutro += 1
+	}
+	else if (acidulado == 2 && neutro == 0){
+		sprite_index = s_placa_de_4_pocos_22_21
+		neutro += 1
+	}
+	else if (acidulado == 2 && neutro == 1){
+		sprite_index = s_placa_de_4_pocos_22_22
+		neutro += 1
+	}
+	else {
+	create_textbox(other.x, other.y, "A placa já está preenchida.")
+	other.deposit_locked = true
+	return
+	}
+else{
+	create_textbox(other.x, other.y, "Coloque o esmalte e a dentina primeiro.")
+	other.deposit_locked = true
 	return
 }
 

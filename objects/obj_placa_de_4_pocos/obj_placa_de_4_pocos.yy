@@ -39,8 +39,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"s_placa_de_4_pocos_00",
-    "path":"sprites/s_placa_de_4_pocos_00/s_placa_de_4_pocos_00.yy",
+    "name":"s_placa_de_4_pocos_close_00",
+    "path":"sprites/s_placa_de_4_pocos_close_00/s_placa_de_4_pocos_close_00.yy",
   },
   "spriteMaskId":null,
   "visible":true,
