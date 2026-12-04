@@ -73,6 +73,11 @@ enum OPTIONS {
 	USAR_BANHO_MARIA,
 	ABRIR,
 	FECHAR,
+	LIGAR_BUNSEN,
+	DESLIGAR_BUNSEN,
+	PEGAR_LAMINA,
+	IDENTIFICAR_LAMINA,
+	ESTERILIZAR_ALCA
 }
 
 options_string = [
@@ -135,5 +140,10 @@ options_string = [
 	"Abrir tampão fosfato",
 	"Usar banho maria",
 	"Abrir",
-	"Fechar"
+	"Fechar",
+	"Ligar bico de bunsen",
+	"Desligar bico de bunsen",
+	"Pegar lâmina",
+	"Identificar lado lâmina",
+	"Esterelizar alça"
 ]
