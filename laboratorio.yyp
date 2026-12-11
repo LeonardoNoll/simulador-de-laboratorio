@@ -91,8 +91,8 @@
     {"$GMFolder":"","%Name":"congratulations","folderPath":"folders/Sprites/congratulations.yy","name":"congratulations","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"experiment_10","folderPath":"folders/Sprites/experiment_10.yy","name":"experiment_10","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"bunsen","folderPath":"folders/Sprites/experiment_10/bunsen.yy","name":"bunsen","resourceType":"GMFolder","resourceVersion":"2.0",},
-    {"$GMFolder":"","%Name":"microscopio","folderPath":"folders/Sprites/experiment_10/microscopio.yy","name":"microscopio","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"lamina_modificações","folderPath":"folders/Sprites/experiment_10/lamina_modificações.yy","name":"lamina_modificações","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"microscopio","folderPath":"folders/Sprites/experiment_10/microscopio.yy","name":"microscopio","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"pipeta_descartavel","folderPath":"folders/Sprites/experiment_10/pipeta_descartavel.yy","name":"pipeta_descartavel","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"experiment_3","folderPath":"folders/Sprites/experiment_3.yy","name":"experiment_3","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"test_tubes","folderPath":"folders/Sprites/experiment_3/test_tubes.yy","name":"test_tubes","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -124,7 +124,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.100.0.1142",
+    "IDEVersion":"2026.0.0.16",
   },
   "name":"laboratorio",
   "resources":[
@@ -503,6 +503,7 @@
     {"id":{"name":"s_10_ocular","path":"sprites/s_10_ocular/s_10_ocular.yy",},},
     {"id":{"name":"s_1ml_pipette_tip_open","path":"sprites/s_1ml_pipette_tip_open/s_1ml_pipette_tip_open.yy",},},
     {"id":{"name":"s_1ml_pipette_tip","path":"sprites/s_1ml_pipette_tip/s_1ml_pipette_tip.yy",},},
+    {"id":{"name":"s_1ml_tip","path":"sprites/s_1ml_tip/s_1ml_tip.yy",},},
     {"id":{"name":"s_40_ocular","path":"sprites/s_40_ocular/s_40_ocular.yy",},},
     {"id":{"name":"s_acetic_acid_2","path":"sprites/s_acetic_acid_2/s_acetic_acid_2.yy",},},
     {"id":{"name":"s_acetic_acid_3","path":"sprites/s_acetic_acid_3/s_acetic_acid_3.yy",},},
@@ -764,6 +765,7 @@
     {"roomId":{"name":"rm_coleta_de_biofilme_supragengival","path":"rooms/rm_coleta_de_biofilme_supragengival/rm_coleta_de_biofilme_supragengival.yy",},},
     {"roomId":{"name":"rm_coleta_de_biofilme_supragengival_2","path":"rooms/rm_coleta_de_biofilme_supragengival_2/rm_coleta_de_biofilme_supragengival_2.yy",},},
     {"roomId":{"name":"rm_10_coleta_de_fungos_com_lactofenol","path":"rooms/rm_10_coleta_de_fungos_com_lactofenol/rm_10_coleta_de_fungos_com_lactofenol.yy",},},
+    {"roomId":{"name":"rm_mouth","path":"rooms/rm_mouth/rm_mouth.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
