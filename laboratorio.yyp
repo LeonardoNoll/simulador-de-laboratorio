@@ -122,7 +122,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.0.0.16",
+    "IDEVersion":"2024.14.4.222",
   },
   "name":"laboratorio",
   "resources":[
@@ -224,6 +224,7 @@
     {"id":{"name":"obj_locker_GUI","path":"objects/obj_locker_GUI/obj_locker_GUI.yy",},},
     {"id":{"name":"obj_magnetic_stirrer_experiment_6","path":"objects/obj_magnetic_stirrer_experiment_6/obj_magnetic_stirrer_experiment_6.yy",},},
     {"id":{"name":"obj_magnetic_stirrer","path":"objects/obj_magnetic_stirrer/obj_magnetic_stirrer.yy",},},
+    {"id":{"name":"obj_magnetic_strirrer_experiment_12","path":"objects/obj_magnetic_strirrer_experiment_12/obj_magnetic_strirrer_experiment_12.yy",},},
     {"id":{"name":"obj_micropipette","path":"objects/obj_micropipette/obj_micropipette.yy",},},
     {"id":{"name":"obj_microtube","path":"objects/obj_microtube/obj_microtube.yy",},},
     {"id":{"name":"obj_minus_minute_centrifuge_btn","path":"objects/obj_minus_minute_centrifuge_btn/obj_minus_minute_centrifuge_btn.yy",},},
