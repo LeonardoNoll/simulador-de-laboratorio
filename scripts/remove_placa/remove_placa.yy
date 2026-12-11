@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"remove_placa",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"remove_placa",
+  "parent":{
+    "name":"experiment_12",
+    "path":"folders/Scripts/experiment_12.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

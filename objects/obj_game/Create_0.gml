@@ -75,6 +75,7 @@ enum OPTIONS {
 	FECHAR,
 	TAMPAR_PLACA,
 	DESTAMPAR_PLACA,
+	REMOVER_PLACA,
 }
 
 options_string = [
@@ -139,5 +140,6 @@ options_string = [
 	"Abrir",
 	"Fechar",
 	"Tampar placa",
-	"Destampar placa"
+	"Destampar placa",
+	"Remover placa"
 ]
