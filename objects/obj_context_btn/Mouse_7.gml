@@ -195,6 +195,9 @@ switch(option) {
 	case OPTIONS.DESTAMPAR_PLACA:
 		open_placa()
 		break
+	case OPTIONS.REMOVER_PLACA:
+		remove_placa()
+		break
 }
 
 instance_destroy(obj_context_menu)

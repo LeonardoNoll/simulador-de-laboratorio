@@ -1,5 +1,9 @@
 if (!other.drag_mode || other.deposit_locked) return
-
+if (top){
+	create_textbox(other.x, other.y, "Retire a placa do agitador antes de adicionar o material.")
+	other.deposit_locked = true
+	return
+}
 if (tampado) {
 	create_textbox(other.x, other.y, "Destampe a placa antes de adicionar o material.")
 	other.deposit_locked = true
@@ -41,5 +45,4 @@ else{
 	other.deposit_locked = true
 	return
 }
-
 other.deposit_locked = true

@@ -17,4 +17,6 @@ acidulado = 0
 neutro = 0
 tampado = true
 options = [OPTIONS.DESTAMPAR_PLACA]
-
+top = false
+original_x = base_x
+original_y = base_y

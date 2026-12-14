@@ -12,8 +12,8 @@
     "path":"folders/Objects/experiment_12.yy",
   },
   "parentObjectId":{
-    "name":"obj_clickable_need_EPI",
-    "path":"objects/obj_clickable_need_EPI/obj_clickable_need_EPI.yy",
+    "name":"obj_magnetic_stirrer",
+    "path":"objects/obj_magnetic_stirrer/obj_magnetic_stirrer.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,
